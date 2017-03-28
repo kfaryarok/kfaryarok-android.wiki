@@ -3,7 +3,7 @@ Welcome to our wiki!
 ## Links
 [Issues](https://github.com/kfaryarok/kfaryarok-android/issues) \
 [Travis-CI Test server](http://travis-ci.org/kfaryarok/kfaryarok-android) \
-[Jenkins Build Server](http://tsbcdev.xyz:8080/jobs/kfaryarok-android)
+[Jenkins Build Server](http://tbscdev.xyz:8080/jobs/kfaryarok-android)
 
 ## Releases
 As we're not an organized development team, we try to work on the app whenever we can, and thus updates can take longer time to arrive. Every day, our Jenkins server builds the latest version of the app, and it's available to download in there. Make sure you download the "app-debug.apk" and not the "app-release-unsigned.apk". ***NOTE: The app is still in major development stage, and therefore it may be unstable or contain bugs. If you see bugs, we'll be happy to fix it (see "Contributing" section)***
